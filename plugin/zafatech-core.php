@@ -3,7 +3,7 @@
  * Plugin Name: Zafa Tech Core
  * Plugin URI: https://zafatech.example
  * Description: Companion plugin for Zafa Tech: custom post types, bilingual fields and demo content importer.
- * Version: 1.1.0
+ * Version: 1.2.0
  * Author: Zafa Tech
  * License: GPL-2.0-or-later
  * Text Domain: zafatech-core

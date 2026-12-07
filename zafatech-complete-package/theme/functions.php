@@ -40,10 +40,10 @@ function zafatech_setup() {
 add_action('after_setup_theme', 'zafatech_setup');
 
 function zafatech_enqueue() {
-    wp_enqueue_style('zafatech-style', get_template_directory_uri() . '/assets/css/style.css', array(), '1.4.0');
+    wp_enqueue_style('zafatech-style', get_template_directory_uri() . '/assets/css/style.css', array(), '1.5.0');
     wp_enqueue_style('zafatech-animate', 'https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css', array(), '4.1.1');
     wp_enqueue_style('zafatech-fonts', 'https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap', array(), null);
-    wp_enqueue_script('zafatech-app', get_template_directory_uri() . '/assets/js/app.js', array(), '1.4.0', true);
+    wp_enqueue_script('zafatech-app', get_template_directory_uri() . '/assets/js/app.js', array(), '1.5.0', true);
     wp_localize_script('zafatech-app', 'ztStrings', array(
         'noSymptoms' => __('No symptoms selected yet.', 'zafatech'),
         'lang' => zt_current_lang(),
